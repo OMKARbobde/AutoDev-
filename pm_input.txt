@@ -1,0 +1,3 @@
+Develop an Expense Tracker web app that lets users record expenses with amount, category, and date, and view total spending by category.
+The app does not require user authentication and should work for a single user.
+The UI should be more eye-pleasing, appealing and beginner-friendly.

@@ -1,0 +1,1 @@
+CORS header mismatch on /expenses: expected http://localhost:8000 or '*', got http://127.0.0.1:8000
